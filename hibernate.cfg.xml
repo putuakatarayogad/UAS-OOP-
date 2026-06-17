@@ -1,0 +1,21 @@
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="jakarta.persistence.jdbc.driver">com.mysql.cj.jdbc.Driver</property>
+        <property name="jakarta.persistence.jdbc.url">jdbc:mysql://localhost:3306/uasdb?useSSL=false&amp;serverTimezone=UTC</property>
+        <property name="jakarta.persistence.jdbc.user">root</property>
+        <property name="jakarta.persistence.jdbc.password">YOUR_PASSWORD</property>
+
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <mapping class="model.Person"/>
+        <mapping class="model.Student"/>
+        <mapping class="model.Lecturer"/>
+        <mapping class="model.Staff"/>
+
+    </session-factory>
+</hibernate-configuration>
